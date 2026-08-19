@@ -1,0 +1,25 @@
+REF_AREA,REF_AREA_LABEL,INDICATOR,INDICATOR_LABEL,TIME_PERIOD,OBS_VALUE,UNIT_MEASURE_LABEL,OBS_STATUS_LABEL
+BWA,Botswana,PCH_IXP_NUM,Number of IXPs (PCH),2024,1.0,Internet exchange points (IXPs),Normal value
+EGY,"Egypt, Arab Rep.",PCH_IXP_NUM,Number of IXPs (PCH),2024,2.0,Internet exchange points (IXPs),Normal value
+GHA,Ghana,PCH_IXP_NUM,Number of IXPs (PCH),2024,2.0,Internet exchange points (IXPs),Normal value
+KEN,Kenya,PCH_IXP_NUM,Number of IXPs (PCH),2024,3.0,Internet exchange points (IXPs),Normal value
+LSO,Lesotho,PCH_IXP_NUM,Number of IXPs (PCH),2024,1.0,Internet exchange points (IXPs),Normal value
+MOZ,Mozambique,PCH_IXP_NUM,Number of IXPs (PCH),2024,1.0,Internet exchange points (IXPs),Normal value
+MUS,Mauritius,PCH_IXP_NUM,Number of IXPs (PCH),2024,1.0,Internet exchange points (IXPs),Normal value
+NAM,Namibia,PCH_IXP_NUM,Number of IXPs (PCH),2024,1.0,Internet exchange points (IXPs),Normal value
+NGA,Nigeria,PCH_IXP_NUM,Number of IXPs (PCH),2024,4.0,Internet exchange points (IXPs),Normal value
+ZAF,South Africa,PCH_IXP_NUM,Number of IXPs (PCH),2024,7.0,Internet exchange points (IXPs),Normal value
+ZMB,Zambia,PCH_IXP_NUM,Number of IXPs (PCH),2024,2.0,Internet exchange points (IXPs),Normal value
+ZWE,Zimbabwe,PCH_IXP_NUM,Number of IXPs (PCH),2024,1.0,Internet exchange points (IXPs),Normal value
+BWA,Botswana,PCH_IXP_PARTICIPANTS,"IXP median participants, count (PCH)",2024,14.0,Participants,Normal value
+EGY,"Egypt, Arab Rep.",PCH_IXP_PARTICIPANTS,"IXP median participants, count (PCH)",2024,8.0,Participants,Normal value
+GHA,Ghana,PCH_IXP_PARTICIPANTS,"IXP median participants, count (PCH)",2024,18.0,Participants,Normal value
+KEN,Kenya,PCH_IXP_PARTICIPANTS,"IXP median participants, count (PCH)",2024,48.0,Participants,Normal value
+LSO,Lesotho,PCH_IXP_PARTICIPANTS,"IXP median participants, count (PCH)",2024,8.0,Participants,Normal value
+MOZ,Mozambique,PCH_IXP_PARTICIPANTS,"IXP median participants, count (PCH)",2024,15.0,Participants,Normal value
+MUS,Mauritius,PCH_IXP_PARTICIPANTS,"IXP median participants, count (PCH)",2024,10.0,Participants,Normal value
+NAM,Namibia,PCH_IXP_PARTICIPANTS,"IXP median participants, count (PCH)",2024,12.0,Participants,Normal value
+NGA,Nigeria,PCH_IXP_PARTICIPANTS,"IXP median participants, count (PCH)",2024,21.0,Participants,Normal value
+ZAF,South Africa,PCH_IXP_PARTICIPANTS,"IXP median participants, count (PCH)",2024,140.0,Participants,Normal value
+ZMB,Zambia,PCH_IXP_PARTICIPANTS,"IXP median participants, count (PCH)",2024,14.0,Participants,Normal value
+ZWE,Zimbabwe,PCH_IXP_PARTICIPANTS,"IXP median participants, count (PCH)",2024,10.0,Participants,Normal value
