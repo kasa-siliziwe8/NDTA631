@@ -1,0 +1,13 @@
+{
+  "name": "ndta631-group-assignment",
+  "version": "1.0.0",
+  "description": "Report generation script for NDTA 631 Data Analysis and Visualisation group assignment",
+  "private": true,
+  "scripts": {
+    "build-report": "node scripts/06_build_report.js"
+  },
+  "dependencies": {
+    "docx": "^9.6.1",
+    "image-size": "^2.0.2"
+  }
+}

@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+
+# Generated outputs are committed intentionally for this assignment
+# (report, workbook, figures, database, processed CSVs) so graders
+# can review results without re-running the pipeline. Uncomment below
+# to exclude them instead:
+# outputs/
+# database/*.db
+# data/processed/
