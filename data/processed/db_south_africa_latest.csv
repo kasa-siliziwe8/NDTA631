@@ -1,0 +1,13 @@
+country_name,indicator_label,source_dataset,time_period,obs_value
+South Africa,Competition Framework Score (ITU Regulatory Tracker),ITU_ICT,2022,22.0
+South Africa,Digital Development Score (ITU G5),ITU_ICT,2023,17.1296296296
+South Africa,Digital Economy Policy Agenda Score (ITU G5),ITU_ICT,2023,12.037037037
+South Africa,ICT Regulatory Tracker - Overall Score (ITU Regulatory Tracker),ITU_ICT,2022,86.0
+South Africa,National Collaborative Governance Score (ITU G5),ITU_ICT,2023,15.7407407407
+South Africa,Non-weighted Overall Score (ITU G5),ITU_ICT,2023,61.5740740741
+South Africa,Policy Design Principles Score (ITU G5),ITU_ICT,2023,17.5555555556
+South Africa,Regulatory Authority Score (ITU Regulatory Tracker),ITU_ICT,2022,18.0
+South Africa,Regulatory Mandate Score (ITU Regulatory Tracker),ITU_ICT,2022,22.0
+South Africa,Regulatory Regime Score (ITU Regulatory Tracker),ITU_ICT,2022,24.0
+South Africa,"IXP median participants, count (PCH)",PCH_IXP,2024,140.0
+South Africa,Number of IXPs (PCH),PCH_IXP,2024,7.0
