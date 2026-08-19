@@ -1,0 +1,13 @@
+,digital_development_score,digital_economy_policy_score,national_collab_governance_score,g5_overall_score,policy_design_score,reg_authority_score,reg_competition_framework_score,reg_mandate_score,reg_tracker_overall_score,reg_regime_score,num_ixps,ixp_median_participants
+digital_development_score,1.0,0.73,0.67,0.92,0.75,0.37,0.67,0.76,0.85,0.32,0.54,0.32
+digital_economy_policy_score,0.73,1.0,0.91,0.91,0.44,0.66,0.61,0.79,0.81,0.16,0.43,0.2
+national_collab_governance_score,0.67,0.91,1.0,0.88,0.31,0.68,0.5,0.71,0.61,-0.08,0.19,-0.04
+g5_overall_score,0.92,0.91,0.88,1.0,0.68,0.57,0.64,0.86,0.84,0.2,0.52,0.29
+policy_design_score,0.75,0.44,0.31,0.68,1.0,0.17,0.35,0.7,0.62,0.39,0.78,0.72
+reg_authority_score,0.37,0.66,0.68,0.57,0.17,1.0,-0.01,0.49,0.39,0.24,0.26,0.15
+reg_competition_framework_score,0.67,0.61,0.5,0.64,0.35,-0.01,1.0,0.48,0.81,0.04,0.32,0.14
+reg_mandate_score,0.76,0.79,0.71,0.86,0.7,0.49,0.48,1.0,0.7,0.04,0.54,0.41
+reg_tracker_overall_score,0.85,0.81,0.61,0.84,0.62,0.39,0.81,0.7,1.0,0.49,0.64,0.4
+reg_regime_score,0.32,0.16,-0.08,0.2,0.39,0.24,0.04,0.04,0.49,1.0,0.57,0.4
+num_ixps,0.54,0.43,0.19,0.52,0.78,0.26,0.32,0.54,0.64,0.57,1.0,0.9
+ixp_median_participants,0.32,0.2,-0.04,0.29,0.72,0.15,0.14,0.41,0.4,0.4,0.9,1.0
