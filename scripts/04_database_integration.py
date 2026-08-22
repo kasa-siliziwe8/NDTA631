@@ -42,10 +42,7 @@ def load_processed(name: str) -> pd.DataFrame:
         sys.exit(f"ERROR: {path} not found. Run scripts 01 and 02 first.")
     return pd.read_csv(path)
 
-
-# ---------------------------------------------------------------------------
 # 1. BUILD DATABASE: schema + load
-# ---------------------------------------------------------------------------
 
 def build_database(conn: sqlite3.Connection, itu_long: pd.DataFrame, pch_long: pd.DataFrame):
     cur = conn.cursor()
@@ -118,10 +115,7 @@ def build_database(conn: sqlite3.Connection, itu_long: pd.DataFrame, pch_long: p
     print(f"Loaded: {len(countries)} countries, {len(indicators)} indicators, "
           f"{len(observations)} observations.")
 
-
-# ---------------------------------------------------------------------------
 # 2. QUERY: analytical SQL, results loaded back into Pandas
-# ---------------------------------------------------------------------------
 
 def run_queries(conn: sqlite3.Connection):
     print("\n" + "=" * 70)
@@ -203,10 +197,7 @@ def run_queries(conn: sqlite3.Connection):
 
     return df1, df2, df3, df4
 
-
-# ---------------------------------------------------------------------------
 # 3. UPDATE / DELETE: safe, parameterised, transactional
-# ---------------------------------------------------------------------------
 
 def demonstrate_update_delete(conn: sqlite3.Connection):
     print("\n" + "=" * 70)
@@ -295,10 +286,7 @@ def demonstrate_update_delete(conn: sqlite3.Connection):
     print("\n(Reverted the demo UPDATE so the database matches the source CSVs "
           "for downstream reproducibility.)")
 
-
-# ---------------------------------------------------------------------------
 # MAIN
-# ---------------------------------------------------------------------------
 
 def main():
     itu_long = load_processed("itu_ict_clean_long.csv")

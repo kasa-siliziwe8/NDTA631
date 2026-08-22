@@ -49,10 +49,7 @@ def savefig(fig, name):
     plt.close(fig)
     print(f"Saved: {path}")
 
-
-# ---------------------------------------------------------------------------
 # 1. BAR CHART - Regulatory Overall Score, ranked, South Africa highlighted
-# ---------------------------------------------------------------------------
 
 def plot_regulatory_bar(merged: pd.DataFrame):
     df = merged[["REF_AREA", "reg_tracker_overall_score"]].copy()
@@ -78,10 +75,7 @@ def plot_regulatory_bar(merged: pd.DataFrame):
           "This bar chart makes the earlier NumPy finding visible at a glance: SA is "
           "strong, not dominant, on regulatory readiness.")
 
-
-# ---------------------------------------------------------------------------
 # 2. GROUPED BAR CHART - IXP infrastructure (count + participants), log scale
-# ---------------------------------------------------------------------------
 
 def plot_ixp_grouped_bar(merged: pd.DataFrame):
     df = merged[["REF_AREA", "num_ixps", "ixp_median_participants"]].copy()
@@ -122,9 +116,7 @@ def plot_ixp_grouped_bar(merged: pd.DataFrame):
           "(z=+0.81). Most peers cluster at 1-2 IXPs and under 20 participants.")
 
 
-# ---------------------------------------------------------------------------
 # 3. SCATTER PLOT - Regulatory score vs number of IXPs, with trend line
-# ---------------------------------------------------------------------------
 
 def plot_scatter_governance_vs_infra(merged: pd.DataFrame):
     df = merged.copy()
@@ -170,9 +162,7 @@ def plot_scatter_governance_vs_infra(merged: pd.DataFrame):
           "infrastructure lead.")
 
 
-# ---------------------------------------------------------------------------
 # 4. LINE CHART - Regulatory score trend over time, South Africa vs peers
-# ---------------------------------------------------------------------------
 
 def plot_trend_line(itu_long: pd.DataFrame):
     reg = itu_long[itu_long["INDICATOR"] == "ITU_ICT_REG_OVRL_SCR"]
@@ -202,9 +192,7 @@ def plot_trend_line(itu_long: pd.DataFrame):
           "gain of any country between the earliest and most recent 'policy eras'.")
 
 
-# ---------------------------------------------------------------------------
 # 5. BOX PLOT - Distribution of all 10 ITU indicators (latest year), outliers
-# ---------------------------------------------------------------------------
 
 def plot_boxplot_indicators(merged: pd.DataFrame):
     itu_cols = ["digital_development_score", "digital_economy_policy_score",
@@ -243,10 +231,7 @@ def plot_boxplot_indicators(merged: pd.DataFrame):
           "The boxes show the peer group's spread is wide for indicators like Digital "
           "Development Score and narrow for Regulatory Authority Score.")
 
-
-# ---------------------------------------------------------------------------
 # 6. HISTOGRAM - Distribution of the composite index across all 12 countries
-# ---------------------------------------------------------------------------
 
 def plot_histogram_composite(itu_long: pd.DataFrame, zscores: pd.DataFrame):
     # Use the FULL country-year panel (180 observations: 12 countries x 15 years)
@@ -282,10 +267,7 @@ def plot_histogram_composite(itu_long: pd.DataFrame, zscores: pd.DataFrame):
           f"that scores in the 80s-90s are common by the later years, so SA's current "
           f"score is high but not off the historical scale for this peer group.")
 
-
-# ---------------------------------------------------------------------------
 # MAIN
-# ---------------------------------------------------------------------------
 
 def main():
     merged = load_processed("merged_south_africa_peers.csv")

@@ -37,10 +37,7 @@ def load_processed(name: str) -> pd.DataFrame:
         sys.exit(f"ERROR: {path} not found. Run scripts/01_data_preparation.py first.")
     return pd.read_csv(path)
 
-
-# ---------------------------------------------------------------------------
 # A. TIME-SERIES ARRAY: countries x years, Regulatory Overall Score
-# ---------------------------------------------------------------------------
 
 def build_time_series_array(itu_long: pd.DataFrame):
     """
@@ -141,7 +138,7 @@ def analyse_time_series(arr: np.ndarray, countries: np.ndarray, years: np.ndarra
     }
 
 
-# ---------------------------------------------------------------------------
+# ----------------------------------------------------------
 # B. SNAPSHOT ARRAY: countries x indicators (governance + infrastructure)
 # ---------------------------------------------------------------------------
 
@@ -232,10 +229,7 @@ def analyse_snapshot(arr: np.ndarray, countries: np.ndarray, indicators: np.ndar
         "r_reg_ixp": r_reg_ixp, "r_reg_part": r_reg_part,
     }
 
-
-# ---------------------------------------------------------------------------
 # MAIN
-# ---------------------------------------------------------------------------
 
 def main():
     itu_long = load_processed("itu_ict_clean_long.csv")

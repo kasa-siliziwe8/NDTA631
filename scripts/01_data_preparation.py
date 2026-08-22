@@ -27,9 +27,7 @@ import sys
 import pandas as pd
 import numpy as np
 
-# ---------------------------------------------------------------------------
 # 0. CONFIGURATION
-# ---------------------------------------------------------------------------
 
 RAW_DIR = os.path.join(os.path.dirname(__file__), "..", "data", "raw")
 PROCESSED_DIR = os.path.join(os.path.dirname(__file__), "..", "data", "processed")
@@ -67,10 +65,7 @@ KEEP_COLS = [
     "UNIT_MEASURE_LABEL", "OBS_STATUS_LABEL",
 ]
 
-
-# ---------------------------------------------------------------------------
 # 1. LOAD (with error handling)
-# ---------------------------------------------------------------------------
 
 def load_csv(path: str) -> pd.DataFrame:
     """Load a World Bank Data360 CSV export, with basic error handling."""
@@ -88,10 +83,7 @@ def load_csv(path: str) -> pd.DataFrame:
 
     return df
 
-
-# ---------------------------------------------------------------------------
 # 2. CLEAN
-# ---------------------------------------------------------------------------
 
 def drop_constant_and_redundant_columns(df: pd.DataFrame) -> pd.DataFrame:
     """Keep only the columns that carry real information for this analysis."""
@@ -146,10 +138,7 @@ def clean_dataset(df: pd.DataFrame, name: str) -> pd.DataFrame:
 
     return df
 
-
-# ---------------------------------------------------------------------------
 # 3. RESHAPE (long -> wide) + HANDLE MISSING VALUES
-# ---------------------------------------------------------------------------
 
 def pivot_long_to_wide(df: pd.DataFrame) -> pd.DataFrame:
     """
@@ -205,10 +194,7 @@ def verify_peer_country_coverage(itu: pd.DataFrame, pch: pd.DataFrame) -> None:
         print("OK: all 12 peer countries (including South Africa) are present "
               "in BOTH datasets. No country will be silently dropped by the merge.")
 
-
-# ---------------------------------------------------------------------------
 # 4. MAIN PIPELINE
-# ---------------------------------------------------------------------------
 
 def main():
     # --- Load ---

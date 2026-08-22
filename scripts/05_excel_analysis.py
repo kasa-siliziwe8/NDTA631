@@ -76,10 +76,7 @@ def autosize_columns(ws, ncols, min_width=10, max_width=32):
         )
         ws.column_dimensions[letter].width = min(max(longest + 2, min_width), max_width)
 
-
-# ---------------------------------------------------------------------------
 # SHEET 1: Raw Data
-# ---------------------------------------------------------------------------
 
 def build_raw_sheet(wb: Workbook, df: pd.DataFrame):
     ws = wb.active
@@ -115,10 +112,7 @@ def build_raw_sheet(wb: Workbook, df: pd.DataFrame):
     autosize_columns(ws, len(headers))
     return n  # number of data rows
 
-
-# ---------------------------------------------------------------------------
 # SHEET 2: Transformed (live formulas referencing Raw Data)
-# ---------------------------------------------------------------------------
 
 def build_transformed_sheet(wb: Workbook, n: int):
     ws = wb.create_sheet("Transformed")
@@ -195,10 +189,7 @@ def build_transformed_sheet(wb: Workbook, n: int):
 
     return headers
 
-
-# ---------------------------------------------------------------------------
 # SHEET 3: Summary with conditional formatting
-# ---------------------------------------------------------------------------
 
 def build_summary_sheet(wb: Workbook, n: int):
     ws = wb.create_sheet("Summary CondFormat")
@@ -277,10 +268,7 @@ def build_summary_sheet(wb: Workbook, n: int):
 
     return headers
 
-
-# ---------------------------------------------------------------------------
 # SHEET 4: Charts (native Excel charts, built from Transformed data)
-# ---------------------------------------------------------------------------
 
 def build_charts_sheet(wb: Workbook, n: int):
     ws_data = wb["Transformed"]
@@ -327,10 +315,7 @@ def build_charts_sheet(wb: Workbook, n: int):
 
     return ws
 
-
-# ---------------------------------------------------------------------------
 # MAIN
-# ---------------------------------------------------------------------------
 
 def main():
     df = load_data()
